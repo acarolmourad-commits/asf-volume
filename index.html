@@ -124,13 +124,36 @@ addXP(5);
     if(document.querySelector('.asf-sat-nav'))return;
     var old=document.querySelector('.asf-rede-nav');if(old)old.remove();
     var sites=[["asf-app","🌊 App"],["asf-praias","🏖️ Praias"],["asf-previsao","🌈 Previsão"],["asf-treino","🏋️ Treino"],["asf-eventos","📅 Eventos"],["asf-glossario","📖 Glossário"],["asf-comunidade","👬 Comunidade"],["asf-seguranca","🛺 Segurança"],["asf-equipamento","🏄‍♀️ Equipamento"],["asf-quiz","🧠 Quiz"],["asf-nutricao","🥗 Nutrição"],["asf-viagens","✈️ Viagens"],["asf-historia","🌆 História"],["asf-bemestar","🧘‍♀️ Bem-estar"],["asf-ranking","🏇 Ranking"],["asf-diario","📓 Diário"],["asf-respira","🫁 Respira"],["asf-volume","📐 Volume"],["asf-yoga","🧘 Yoga"],["asf-sos","🆘 SOS"],["asf-eco","🌱 Eco"]];
+    var officialUrls={
+      "asf-app": "https://asf.surf/",
+      "asf-praias": "https://praias.asf.surf/",
+      "asf-previsao": "https://previsao.asf.surf/",
+      "asf-treino": "https://treino.asf.surf/",
+      "asf-eventos": "https://asf.surf/calendario/",
+      "asf-glossario": "https://glossario.asf.surf/",
+      "asf-comunidade": "https://comunidade.asf.surf/",
+      "asf-seguranca": "https://seguranca.asf.surf/",
+      "asf-equipamento": "https://equipamento.asf.surf/",
+      "asf-quiz": "https://quiz.asf.surf/",
+      "asf-nutricao": "https://nutricao.asf.surf/",
+      "asf-viagens": "https://viagens.asf.surf/",
+      "asf-historia": "https://historia.asf.surf/",
+      "asf-bemestar": "https://bemestar.asf.surf/",
+      "asf-ranking": "https://ranking.asf.surf/",
+      "asf-diario": "https://diario.asf.surf/",
+      "asf-respira": "https://respira.asf.surf/",
+      "asf-volume": "https://volume.asf.surf/",
+      "asf-yoga": "https://yoga.asf.surf/",
+      "asf-sos": "https://sos.asf.surf/",
+      "asf-eco": "https://eco.asf.surf/"
+    };
     var nav=document.createElement('nav');
     nav.className='asf-sat-nav';
     nav.setAttribute('aria-label','Ecossistema ASF');
     nav.style.cssText='background:linear-gradient(135deg,#0ea5e9,#6366f1);padding:.6rem 1rem;display:flex;flex-wrap:wrap;gap:.35rem;justify-content:center;position:sticky;top:0;z-index:10000;';
     sites.forEach(function(s){
       var a=document.createElement('a');
-      a.href='https://acarolmourad-commits.github.io/'+s[0]+'/';
+      a.href=officialUrls[s[0]];
       a.textContent=s[1];
       a.style.cssText='color:#e0f2fe;text-decoration:none;font-weight:600;font-size:.75rem;padding:.28rem .55rem;border-radius:999px;background:rgba(255,255,255,.12);font-family:inherit;';
       a.onmouseover=function(){a.style.background='rgba(255,255,255,.35)';};
