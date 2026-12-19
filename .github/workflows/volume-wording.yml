@@ -1,0 +1,16 @@
+name: ASF Volume wording regression
+on:
+  pull_request:
+    paths: ['index.html', 'tests/volume-wording.cjs', '.github/workflows/volume-wording.yml']
+permissions:
+  contents: read
+jobs:
+  wording:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/volume-wording.cjs
