@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ASF Volume — A ciência do volume da prancha | ASF</title>
-<meta name="description" content="Calculadora de volume ideal + a ciência por trás: flutuação, densidade, como o volume afeta remada, drop e manobras. Guia completo da rede ASF.">
+<meta name="description" content="Estimativa de volume da prancha + a ciência por trás: flutuação, densidade, como o volume afeta remada, drop e manobras. Guia completo da rede ASF.">
 <style>
 :root{--rosa:#ff4d8d;--roxo:#7b2ff7;--areia:#fff5ec;--mar:#00c2cb}
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
@@ -38,7 +38,7 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ASF — Associação de Surf Feminino">
 <meta property="og:title" content="ASF Volume — A ciência do volume da prancha | ASF">
-<meta property="og:description" content="Calculadora de volume ideal + a física da flutuação explicada: como litros afetam remada, drop e evolução">
+<meta property="og:description" content="Estimativa de volume da prancha + a física da flutuação explicada: como litros afetam remada, drop e evolução">
 <meta property="og:url" content="https://volume.asf.surf/">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:image" content="https://acarolmourad-commits.github.io/thumbnails/asf-volume.jpg">
@@ -54,7 +54,7 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 <header><h1>📐 ASF Volume</h1><p>A ciência do volume da prancha — calcule o seu e entenda o porquê</p></header>
 
 <main>
-<div class="card"><h2>🧮 Calculadora de volume ideal</h2>
+<div class="card"><h2>🧮 Estimativa de volume da prancha</h2>
 <label>Seu peso (kg)</label><input id="peso" type="number" placeholder="60">
 <label>Nível</label><select id="nivel"><option value="0.9">Iniciante (primeiras sessões)</option><option value="0.65">Intermediária (já pega onda sozinha)</option><option value="0.45">Avançada (manobras consistentes)</option><option value="0.38">Performance/competição</option></select>
 <label>Tipo de prancha desejado</label><select id="tipo"><option value="long">Longboard (9'0"+)</option><option value="fun">Funboard/Evolution (7'–8')</option><option value="short">Shortboard (5'8"–6'4")</option></select>
@@ -112,7 +112,7 @@ const f=parseFloat(document.getElementById('nivel').value);
 const t=document.getElementById('tipo').value;
 if(!p)return;
 const v=p*f, vmin=(v*0.95).toFixed(1), vmax=(v*1.08).toFixed(1);
-document.getElementById('res').innerHTML=`<div class="res"><b style="color:var(--rosa);font-size:17px">Volume ideal: ~${v.toFixed(1)} litros</b> (faixa segura: ${vmin}–${vmax} L)<br>
+document.getElementById('res').innerHTML=`<div class="res"><b style="color:var(--rosa);font-size:17px">Volume estimado: ~${v.toFixed(1)} litros</b> (Faixa estimada: ${vmin}–${vmax} L)<br><small>Esta é uma estimativa; o volume é só um dos fatores na escolha da prancha.</small><br>
 Razão volume/peso: <b>${f} L/kg</b> — ${f>=0.9?'flutuação total, perfeita para aprender':f>=0.65?'equilíbrio entre estabilidade e resposta':f>=0.45?'exige remada forte, entrega manobras':'zona de alto rendimento'}.<br>
 <b>${TIPOS[t].nome}:</b> ${TIPOS[t].extra}</div>`;
 addXP(5);
